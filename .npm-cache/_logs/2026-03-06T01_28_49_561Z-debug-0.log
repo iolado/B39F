@@ -1,0 +1,840 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.13.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/.npmrc
+5 silly config load:file:/Users/ifeoladokun/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/.npm-cache/_logs/2026-03-06T01_28_49_561Z-
+10 verbose logfile /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/.npm-cache/_logs/2026-03-06T01_28_49_561Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 http fetch GET https://registry.npmjs.org/npm attempt 1 failed with ENOTFOUND
+14 silly idealTree buildDeps
+15 silly reify mark retired [
+15 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/cookie'
+15 silly reify ]
+16 silly reify mark retired [
+16 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/es-module-lexer'
+16 silly reify ]
+17 silly reify mark retired [
+17 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/esbuild'
+17 silly reify ]
+18 silly reify mark retired [
+18 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/fdir'
+18 silly reify ]
+19 silly reify mark retired [
+19 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/formidable'
+19 silly reify ]
+20 silly reify mark retired [
+20 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/pg'
+20 silly reify ]
+21 silly reify mark retired [
+21 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/pg-cloudflare'
+21 silly reify ]
+22 silly reify mark retired [
+22 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/pg-connection-string'
+22 silly reify ]
+23 silly reify mark retired [
+23 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/pg-pool'
+23 silly reify ]
+24 silly reify mark retired [
+24 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/pg-protocol'
+24 silly reify ]
+25 silly reify mark retired [
+25 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/pgpass'
+25 silly reify ]
+26 silly reify mark retired [
+26 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/picomatch'
+26 silly reify ]
+27 silly reify mark retired [
+27 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/postgres-bytea'
+27 silly reify ]
+28 silly reify mark retired [
+28 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/rollup'
+28 silly reify ]
+29 silly reify mark retired [
+29 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/split2'
+29 silly reify ]
+30 silly reify mark retired [
+30 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/std-env'
+30 silly reify ]
+31 silly reify mark retired [
+31 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/tinyglobby'
+31 silly reify ]
+32 silly reify mark retired [
+32 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/vite'
+32 silly reify ]
+33 silly reify mark retired [
+33 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/vite-node'
+33 silly reify ]
+34 silly reify mark retired [
+34 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/vitest'
+34 silly reify ]
+35 silly reify mark retired [
+35 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/aix-ppc64'
+35 silly reify ]
+36 silly reify mark retired [
+36 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/android-arm'
+36 silly reify ]
+37 silly reify mark retired [
+37 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/android-arm64'
+37 silly reify ]
+38 silly reify mark retired [
+38 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/darwin-arm64'
+38 silly reify ]
+39 silly reify mark retired [
+39 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/android-x64'
+39 silly reify ]
+40 silly reify mark retired [
+40 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/darwin-x64'
+40 silly reify ]
+41 silly reify mark retired [
+41 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/freebsd-arm64'
+41 silly reify ]
+42 silly reify mark retired [
+42 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/freebsd-x64'
+42 silly reify ]
+43 silly reify mark retired [
+43 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-arm'
+43 silly reify ]
+44 silly reify mark retired [
+44 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-arm64'
+44 silly reify ]
+45 silly reify mark retired [
+45 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-ia32'
+45 silly reify ]
+46 silly reify mark retired [
+46 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-loong64'
+46 silly reify ]
+47 silly reify mark retired [
+47 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-mips64el'
+47 silly reify ]
+48 silly reify mark retired [
+48 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-ppc64'
+48 silly reify ]
+49 silly reify mark retired [
+49 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-riscv64'
+49 silly reify ]
+50 silly reify mark retired [
+50 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-s390x'
+50 silly reify ]
+51 silly reify mark retired [
+51 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-x64'
+51 silly reify ]
+52 silly reify mark retired [
+52 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/netbsd-arm64'
+52 silly reify ]
+53 silly reify mark retired [
+53 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/netbsd-x64'
+53 silly reify ]
+54 silly reify mark retired [
+54 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/openbsd-arm64'
+54 silly reify ]
+55 silly reify mark retired [
+55 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/openbsd-x64'
+55 silly reify ]
+56 silly reify mark retired [
+56 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/sunos-x64'
+56 silly reify ]
+57 silly reify mark retired [
+57 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/win32-arm64'
+57 silly reify ]
+58 silly reify mark retired [
+58 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@noble/hashes'
+58 silly reify ]
+59 silly reify mark retired [
+59 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@paralleldrive/cuid2'
+59 silly reify ]
+60 silly reify mark retired [
+60 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-android-arm-eabi'
+60 silly reify ]
+61 silly reify mark retired [
+61 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-darwin-arm64'
+61 silly reify ]
+62 silly reify mark retired [
+62 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/win32-ia32'
+62 silly reify ]
+63 silly reify mark retired [
+63 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-darwin-x64'
+63 silly reify ]
+64 silly reify mark retired [
+64 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-freebsd-x64'
+64 silly reify ]
+65 silly reify mark retired [
+65 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm-gnueabihf'
+65 silly reify ]
+66 silly reify mark retired [
+66 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm-musleabihf'
+66 silly reify ]
+67 silly reify mark retired [
+67 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm64-gnu'
+67 silly reify ]
+68 silly reify mark retired [
+68 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm64-musl'
+68 silly reify ]
+69 silly reify mark retired [
+69 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-freebsd-arm64'
+69 silly reify ]
+70 silly reify mark retired [
+70 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-powerpc64le-gnu'
+70 silly reify ]
+71 silly reify mark retired [
+71 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-riscv64-gnu'
+71 silly reify ]
+72 silly reify mark retired [
+72 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-riscv64-musl'
+72 silly reify ]
+73 silly reify mark retired [
+73 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-s390x-gnu'
+73 silly reify ]
+74 silly reify mark retired [
+74 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-x64-gnu'
+74 silly reify ]
+75 silly reify mark retired [
+75 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-x64-musl'
+75 silly reify ]
+76 silly reify mark retired [
+76 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-win32-arm64-msvc'
+76 silly reify ]
+77 silly reify mark retired [
+77 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-win32-ia32-msvc'
+77 silly reify ]
+78 silly reify mark retired [
+78 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-win32-x64-msvc'
+78 silly reify ]
+79 silly reify mark retired [
+79 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/expect'
+79 silly reify ]
+80 silly reify mark retired [
+80 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/mocker'
+80 silly reify ]
+81 silly reify mark retired [
+81 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/pretty-format'
+81 silly reify ]
+82 silly reify mark retired [
+82 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/runner'
+82 silly reify ]
+83 silly reify mark retired [
+83 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/snapshot'
+83 silly reify ]
+84 silly reify mark retired [
+84 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/spy'
+84 silly reify ]
+85 silly reify mark retired [
+85 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/utils'
+85 silly reify ]
+86 silly reify mark retired [
+86 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/win32-x64'
+86 silly reify ]
+87 silly reify mark retired [
+87 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-android-arm64'
+87 silly reify ]
+88 silly reify mark retired [
+88 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-loongarch64-gnu'
+88 silly reify ]
+89 silly reify mark retired [
+89 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/mime',
+89 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.bin/mime'
+89 silly reify ]
+90 silly reify mark retired [
+90 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/nanoid',
+90 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.bin/nanoid'
+90 silly reify ]
+91 silly reify mark retired [
+91 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/why-is-node-running',
+91 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.bin/why-is-node-running'
+91 silly reify ]
+92 silly reify moves {
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/cookie': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.cookie-RM1VHqYi',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/es-module-lexer': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.es-module-lexer-kpSxWxhf',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/esbuild': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.esbuild-8V8tdLZr',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/fdir': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.fdir-D36fI5BT',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/formidable': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.formidable-PDiV2G58',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/pg': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.pg-bfTFg3ya',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/pg-cloudflare': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.pg-cloudflare-DBs9rdIe',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/pg-connection-string': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.pg-connection-string-pNFhxfbT',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/pg-pool': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.pg-pool-6jW559kD',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/pg-protocol': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.pg-protocol-yKYwRarm',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/pgpass': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.pgpass-WFTEfdH8',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/picomatch': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.picomatch-g7Rqucd0',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/postgres-bytea': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.postgres-bytea-HIBWtV9Z',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/rollup': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.rollup-6cMB9nHT',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/split2': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.split2-LyqGgTPX',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/std-env': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.std-env-9cPMXWAO',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/tinyglobby': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.tinyglobby-Vib70foO',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/vite': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.vite-jRbWBQoj',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/vite-node': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.vite-node-NBu5jz3d',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/vitest': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.vitest-sUbxqX1P',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/aix-ppc64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.aix-ppc64-e0o2x0i4',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/android-arm': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.android-arm-fwJtkEZP',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/android-arm64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.android-arm64-xsn9UiKW',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/darwin-arm64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.darwin-arm64-EuTy5tbb',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/android-x64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.android-x64-vj4kVs3b',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/darwin-x64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.darwin-x64-sZmlVoww',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/freebsd-arm64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.freebsd-arm64-COjZNUZw',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/freebsd-x64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.freebsd-x64-RrL92Sdw',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-arm': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.linux-arm-1k76DNmh',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-arm64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.linux-arm64-T9yKUk2i',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-ia32': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.linux-ia32-yRiD7OlQ',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-loong64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.linux-loong64-4q6pHMWB',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-mips64el': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.linux-mips64el-YIyuBW3r',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-ppc64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.linux-ppc64-luxXxXXY',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-riscv64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.linux-riscv64-3bvCMUwe',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-s390x': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.linux-s390x-9wAfczzN',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-x64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.linux-x64-Y2pZXWoW',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/netbsd-arm64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.netbsd-arm64-yZuOdFDY',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/netbsd-x64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.netbsd-x64-oEZQgDnN',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/openbsd-arm64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.openbsd-arm64-fvT8dsHq',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/openbsd-x64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.openbsd-x64-c0Sd30NC',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/sunos-x64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.sunos-x64-R4zq97rT',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/win32-arm64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.win32-arm64-RhZW405c',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@noble/hashes': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@noble/.hashes-0Kcm4BtE',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@paralleldrive/cuid2': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@paralleldrive/.cuid2-MzCCbjbI',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-android-arm-eabi': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-android-arm-eabi-5tr6mPBR',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-darwin-arm64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-darwin-arm64-Qrvo1LkI',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/win32-ia32': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.win32-ia32-xZoLJsF3',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-darwin-x64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-darwin-x64-K9fWFVj7',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-freebsd-x64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-freebsd-x64-lVUam238',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm-gnueabihf': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-linux-arm-gnueabihf-Pcc0zoMS',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm-musleabihf': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-linux-arm-musleabihf-atV6mrhr',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm64-gnu': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-linux-arm64-gnu-t7cxszgy',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm64-musl': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-linux-arm64-musl-zP2x0QxN',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-freebsd-arm64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-freebsd-arm64-zk58mNRq',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-powerpc64le-gnu': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-linux-powerpc64le-gnu-iCdUGETI',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-riscv64-gnu': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-linux-riscv64-gnu-QzaJvJOM',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-riscv64-musl': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-linux-riscv64-musl-N7OYaRSJ',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-s390x-gnu': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-linux-s390x-gnu-Aj1Dws33',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-x64-gnu': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-linux-x64-gnu-4veV0yrM',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-x64-musl': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-linux-x64-musl-4iEuDNkc',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-win32-arm64-msvc': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-win32-arm64-msvc-ceLXbRNQ',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-win32-ia32-msvc': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-win32-ia32-msvc-poQSjA8t',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-win32-x64-msvc': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-win32-x64-msvc-KTgAb5mH',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/expect': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/.expect-tbLBIiVB',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/mocker': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/.mocker-Z5ohcdOs',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/pretty-format': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/.pretty-format-eomGH6T0',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/runner': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/.runner-hsq6DSVc',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/snapshot': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/.snapshot-w8hGjWmq',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/spy': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/.spy-t1dd5dOw',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/utils': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@vitest/.utils-aaTEQUT1',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/win32-x64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/.win32-x64-6CDeoEhF',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-android-arm64': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-android-arm64-eeryX13s',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-loongarch64-gnu': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/.rollup-linux-loongarch64-gnu-jNeUR6eM',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/mime': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.mime-M19cZsTw',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.bin/mime': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.bin/.mime-e3X3NPUd',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/nanoid': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.nanoid-IUvbJHTH',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.bin/nanoid': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.bin/.nanoid-aBHL6x3Z',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/why-is-node-running': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.why-is-node-running-J16FafG6',
+92 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.bin/why-is-node-running': '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/.bin/.why-is-node-running-IZvdbtJd'
+92 silly reify }
+93 silly audit bulk request {
+93 silly audit   '@esbuild/aix-ppc64': [ '0.25.3' ],
+93 silly audit   '@esbuild/android-arm': [ '0.25.3' ],
+93 silly audit   '@esbuild/android-arm64': [ '0.25.3' ],
+93 silly audit   '@esbuild/android-x64': [ '0.25.3' ],
+93 silly audit   '@esbuild/darwin-arm64': [ '0.25.3' ],
+93 silly audit   '@esbuild/darwin-x64': [ '0.25.3' ],
+93 silly audit   '@esbuild/freebsd-arm64': [ '0.25.3' ],
+93 silly audit   '@esbuild/freebsd-x64': [ '0.25.3' ],
+93 silly audit   '@esbuild/linux-arm': [ '0.25.3' ],
+93 silly audit   '@esbuild/linux-arm64': [ '0.25.3' ],
+93 silly audit   '@esbuild/linux-ia32': [ '0.25.3' ],
+93 silly audit   '@esbuild/linux-loong64': [ '0.25.3' ],
+93 silly audit   '@esbuild/linux-mips64el': [ '0.25.3' ],
+93 silly audit   '@esbuild/linux-ppc64': [ '0.25.3' ],
+93 silly audit   '@esbuild/linux-riscv64': [ '0.25.3' ],
+93 silly audit   '@esbuild/linux-s390x': [ '0.25.3' ],
+93 silly audit   '@esbuild/linux-x64': [ '0.25.3' ],
+93 silly audit   '@esbuild/netbsd-arm64': [ '0.25.3' ],
+93 silly audit   '@esbuild/netbsd-x64': [ '0.25.3' ],
+93 silly audit   '@esbuild/openbsd-arm64': [ '0.25.3' ],
+93 silly audit   '@esbuild/openbsd-x64': [ '0.25.3' ],
+93 silly audit   '@esbuild/sunos-x64': [ '0.25.3' ],
+93 silly audit   '@esbuild/win32-arm64': [ '0.25.3' ],
+93 silly audit   '@esbuild/win32-ia32': [ '0.25.3' ],
+93 silly audit   '@esbuild/win32-x64': [ '0.25.3' ],
+93 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.0' ],
+93 silly audit   '@noble/hashes': [ '1.8.0' ],
+93 silly audit   '@paralleldrive/cuid2': [ '2.2.2' ],
+93 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-android-arm64': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-darwin-arm64': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-darwin-x64': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-freebsd-x64': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-linux-loongarch64-gnu': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-linux-powerpc64le-gnu': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.40.1' ],
+93 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.40.1' ],
+93 silly audit   '@types/estree': [ '1.0.7' ],
+93 silly audit   '@vitest/expect': [ '3.1.2' ],
+93 silly audit   '@vitest/mocker': [ '3.1.2' ],
+93 silly audit   '@vitest/pretty-format': [ '3.1.2' ],
+93 silly audit   '@vitest/runner': [ '3.1.2' ],
+93 silly audit   '@vitest/snapshot': [ '3.1.2' ],
+93 silly audit   '@vitest/spy': [ '3.1.2' ],
+93 silly audit   '@vitest/utils': [ '3.1.2' ],
+93 silly audit   accepts: [ '2.0.0' ],
+93 silly audit   asap: [ '2.0.6' ],
+93 silly audit   'assertion-error': [ '2.0.1' ],
+93 silly audit   asynckit: [ '0.4.0' ],
+93 silly audit   'body-parser': [ '2.2.0' ],
+93 silly audit   bytes: [ '3.1.2' ],
+93 silly audit   cac: [ '6.7.14' ],
+93 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+93 silly audit   'call-bound': [ '1.0.4' ],
+93 silly audit   chai: [ '5.2.0' ],
+93 silly audit   'check-error': [ '2.1.1' ],
+93 silly audit   'combined-stream': [ '1.0.8' ],
+93 silly audit   'component-emitter': [ '1.3.1' ],
+93 silly audit   'content-disposition': [ '1.0.0' ],
+93 silly audit   'content-type': [ '1.0.5' ],
+93 silly audit   cookie: [ '0.7.2' ],
+93 silly audit   'cookie-signature': [ '1.2.2' ],
+93 silly audit   cookiejar: [ '2.1.4' ],
+93 silly audit   debug: [ '4.4.0' ],
+93 silly audit   'deep-eql': [ '5.0.2' ],
+93 silly audit   'delayed-stream': [ '1.0.0' ],
+93 silly audit   depd: [ '2.0.0' ],
+93 silly audit   dezalgo: [ '1.0.4' ],
+93 silly audit   'dunder-proto': [ '1.0.1' ],
+93 silly audit   'ee-first': [ '1.1.1' ],
+93 silly audit   encodeurl: [ '2.0.0' ],
+93 silly audit   'es-define-property': [ '1.0.1' ],
+93 silly audit   'es-errors': [ '1.3.0' ],
+93 silly audit   'es-module-lexer': [ '1.7.0' ],
+93 silly audit   'es-object-atoms': [ '1.1.1' ],
+93 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+93 silly audit   esbuild: [ '0.25.3' ],
+93 silly audit   'escape-html': [ '1.0.3' ],
+93 silly audit   'estree-walker': [ '3.0.3' ],
+93 silly audit   etag: [ '1.8.1' ],
+93 silly audit   'expect-type': [ '1.2.1' ],
+93 silly audit   express: [ '5.1.0' ],
+93 silly audit   'fast-safe-stringify': [ '2.1.1' ],
+93 silly audit   fdir: [ '6.4.4' ],
+93 silly audit   finalhandler: [ '2.1.0' ],
+93 silly audit   'form-data': [ '4.0.2' ],
+93 silly audit   'mime-db': [ '1.52.0', '1.54.0' ],
+93 silly audit   'mime-types': [ '2.1.35', '3.0.1' ],
+93 silly audit   formidable: [ '3.5.4' ],
+93 silly audit   forwarded: [ '0.2.0' ],
+93 silly audit   fresh: [ '2.0.0' ],
+93 silly audit   fsevents: [ '2.3.3' ],
+93 silly audit   'function-bind': [ '1.1.2' ],
+93 silly audit   'get-intrinsic': [ '1.3.0' ],
+93 silly audit   'get-proto': [ '1.0.1' ],
+93 silly audit   gopd: [ '1.2.0' ],
+93 silly audit   'has-symbols': [ '1.1.0' ],
+93 silly audit   'has-tostringtag': [ '1.0.2' ],
+93 silly audit   hasown: [ '2.0.2' ],
+93 silly audit   'http-errors': [ '2.0.0' ],
+93 silly audit   'iconv-lite': [ '0.6.3' ],
+93 silly audit   inherits: [ '2.0.4' ],
+93 silly audit   'ipaddr.js': [ '1.9.1' ],
+93 silly audit   'is-promise': [ '4.0.0' ],
+93 silly audit   loupe: [ '3.1.3' ],
+93 silly audit   'magic-string': [ '0.30.17' ],
+93 silly audit   'math-intrinsics': [ '1.1.0' ],
+93 silly audit   'media-typer': [ '1.1.0' ],
+93 silly audit   'merge-descriptors': [ '2.0.0' ],
+93 silly audit   methods: [ '1.1.2' ],
+93 silly audit   mime: [ '2.6.0' ],
+93 silly audit   ms: [ '2.1.3' ],
+93 silly audit   nanoid: [ '3.3.11' ],
+93 silly audit   negotiator: [ '1.0.0' ],
+93 silly audit   'object-inspect': [ '1.13.4' ],
+93 silly audit   'on-finished': [ '2.4.1' ],
+93 silly audit   once: [ '1.4.0' ],
+93 silly audit   parseurl: [ '1.3.3' ],
+93 silly audit   'path-to-regexp': [ '8.2.0' ],
+93 silly audit   pathe: [ '2.0.3' ],
+93 silly audit   pathval: [ '2.0.0' ],
+93 silly audit   pg: [ '8.14.1' ],
+93 silly audit   'pg-cloudflare': [ '1.1.1' ],
+93 silly audit   'pg-connection-string': [ '2.7.0' ],
+93 silly audit   'pg-int8': [ '1.0.1' ],
+93 silly audit   'pg-pool': [ '3.8.0' ],
+93 silly audit   'pg-protocol': [ '1.8.0' ],
+93 silly audit   'pg-types': [ '2.2.0' ],
+93 silly audit   pgpass: [ '1.0.5' ],
+93 silly audit   picocolors: [ '1.1.1' ],
+93 silly audit   picomatch: [ '4.0.2' ],
+93 silly audit   postcss: [ '8.5.3' ],
+93 silly audit   'postgres-array': [ '2.0.0' ],
+93 silly audit   'postgres-bytea': [ '1.0.0' ],
+93 silly audit   'postgres-date': [ '1.0.7' ],
+93 silly audit   'postgres-interval': [ '1.2.0' ],
+93 silly audit   'proxy-addr': [ '2.0.7' ],
+93 silly audit   qs: [ '6.14.0' ],
+93 silly audit   'range-parser': [ '1.2.1' ],
+93 silly audit   'raw-body': [ '3.0.0' ],
+93 silly audit   rollup: [ '4.40.1' ],
+93 silly audit   router: [ '2.2.0' ],
+93 silly audit   'safe-buffer': [ '5.2.1' ],
+93 silly audit   'safer-buffer': [ '2.1.2' ],
+93 silly audit   send: [ '1.2.0' ],
+93 silly audit   'serve-static': [ '2.2.0' ],
+93 silly audit   setprototypeof: [ '1.2.0' ],
+93 silly audit   'side-channel': [ '1.1.0' ],
+93 silly audit   'side-channel-list': [ '1.0.0' ],
+93 silly audit   'side-channel-map': [ '1.0.1' ],
+93 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+93 silly audit   siginfo: [ '2.0.0' ],
+93 silly audit   'source-map-js': [ '1.2.1' ],
+93 silly audit   split2: [ '4.2.0' ],
+93 silly audit   stackback: [ '0.0.2' ],
+93 silly audit   statuses: [ '2.0.1' ],
+93 silly audit   'std-env': [ '3.9.0' ],
+93 silly audit   superagent: [ '9.0.2' ],
+93 silly audit   supertest: [ '7.1.0' ],
+93 silly audit   tinybench: [ '2.9.0' ],
+93 silly audit   tinyexec: [ '0.3.2' ],
+93 silly audit   tinyglobby: [ '0.2.13' ],
+93 silly audit   tinypool: [ '1.0.2' ],
+93 silly audit   tinyrainbow: [ '2.0.0' ],
+93 silly audit   tinyspy: [ '3.0.2' ],
+93 silly audit   toidentifier: [ '1.0.1' ],
+93 silly audit   'type-is': [ '2.0.1' ],
+93 silly audit   unpipe: [ '1.0.0' ],
+93 silly audit   vary: [ '1.1.2' ],
+93 silly audit   vite: [ '6.3.3' ],
+93 silly audit   'vite-node': [ '3.1.2' ],
+93 silly audit   vitest: [ '3.1.2' ],
+93 silly audit   'why-is-node-running': [ '2.3.0' ],
+93 silly audit   wrappy: [ '1.0.2' ],
+93 silly audit   xtend: [ '4.0.2' ]
+93 silly audit }
+94 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-loongarch64-gnu
+95 silly reify mark deleted [
+95 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-loongarch64-gnu'
+95 silly reify ]
+96 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-android-arm64
+97 silly reify mark deleted [
+97 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-android-arm64'
+97 silly reify ]
+98 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/win32-x64
+99 silly reify mark deleted [
+99 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/win32-x64'
+99 silly reify ]
+100 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-win32-x64-msvc
+101 silly reify mark deleted [
+101 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-win32-x64-msvc'
+101 silly reify ]
+102 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-win32-ia32-msvc
+103 silly reify mark deleted [
+103 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-win32-ia32-msvc'
+103 silly reify ]
+104 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-win32-arm64-msvc
+105 silly reify mark deleted [
+105 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-win32-arm64-msvc'
+105 silly reify ]
+106 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-x64-musl
+107 silly reify mark deleted [
+107 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-x64-musl'
+107 silly reify ]
+108 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-x64-gnu
+109 silly reify mark deleted [
+109 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-x64-gnu'
+109 silly reify ]
+110 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-s390x-gnu
+111 silly reify mark deleted [
+111 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-s390x-gnu'
+111 silly reify ]
+112 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-riscv64-musl
+113 silly reify mark deleted [
+113 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-riscv64-musl'
+113 silly reify ]
+114 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-riscv64-gnu
+115 silly reify mark deleted [
+115 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-riscv64-gnu'
+115 silly reify ]
+116 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-powerpc64le-gnu
+117 silly reify mark deleted [
+117 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-powerpc64le-gnu'
+117 silly reify ]
+118 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-freebsd-arm64
+119 silly reify mark deleted [
+119 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-freebsd-arm64'
+119 silly reify ]
+120 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm64-musl
+121 silly reify mark deleted [
+121 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm64-musl'
+121 silly reify ]
+122 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm64-gnu
+123 silly reify mark deleted [
+123 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm64-gnu'
+123 silly reify ]
+124 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm-musleabihf
+125 silly reify mark deleted [
+125 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm-musleabihf'
+125 silly reify ]
+126 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm-gnueabihf
+127 silly reify mark deleted [
+127 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-linux-arm-gnueabihf'
+127 silly reify ]
+128 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-freebsd-x64
+129 silly reify mark deleted [
+129 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-freebsd-x64'
+129 silly reify ]
+130 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-darwin-x64
+131 silly reify mark deleted [
+131 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-darwin-x64'
+131 silly reify ]
+132 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/win32-ia32
+133 silly reify mark deleted [
+133 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/win32-ia32'
+133 silly reify ]
+134 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-android-arm-eabi
+135 silly reify mark deleted [
+135 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-android-arm-eabi'
+135 silly reify ]
+136 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/win32-arm64
+137 silly reify mark deleted [
+137 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/win32-arm64'
+137 silly reify ]
+138 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/sunos-x64
+139 silly reify mark deleted [
+139 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/sunos-x64'
+139 silly reify ]
+140 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/openbsd-x64
+141 silly reify mark deleted [
+141 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/openbsd-x64'
+141 silly reify ]
+142 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/openbsd-arm64
+143 silly reify mark deleted [
+143 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/openbsd-arm64'
+143 silly reify ]
+144 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/netbsd-x64
+145 silly reify mark deleted [
+145 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/netbsd-x64'
+145 silly reify ]
+146 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/netbsd-arm64
+147 silly reify mark deleted [
+147 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/netbsd-arm64'
+147 silly reify ]
+148 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-x64
+149 silly reify mark deleted [
+149 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-x64'
+149 silly reify ]
+150 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-s390x
+151 silly reify mark deleted [
+151 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-s390x'
+151 silly reify ]
+152 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-riscv64
+153 silly reify mark deleted [
+153 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-riscv64'
+153 silly reify ]
+154 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-ppc64
+155 silly reify mark deleted [
+155 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-ppc64'
+155 silly reify ]
+156 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-mips64el
+157 silly reify mark deleted [
+157 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-mips64el'
+157 silly reify ]
+158 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-loong64
+159 silly reify mark deleted [
+159 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-loong64'
+159 silly reify ]
+160 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-ia32
+161 silly reify mark deleted [
+161 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-ia32'
+161 silly reify ]
+162 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-arm64
+163 silly reify mark deleted [
+163 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-arm64'
+163 silly reify ]
+164 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-arm
+165 silly reify mark deleted [
+165 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/linux-arm'
+165 silly reify ]
+166 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/freebsd-x64
+167 silly reify mark deleted [
+167 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/freebsd-x64'
+167 silly reify ]
+168 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/freebsd-arm64
+169 silly reify mark deleted [
+169 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/freebsd-arm64'
+169 silly reify ]
+170 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/darwin-x64
+171 silly reify mark deleted [
+171 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/darwin-x64'
+171 silly reify ]
+172 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/android-x64
+173 silly reify mark deleted [
+173 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/android-x64'
+173 silly reify ]
+174 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/android-arm64
+175 silly reify mark deleted [
+175 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/android-arm64'
+175 silly reify ]
+176 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/android-arm
+177 silly reify mark deleted [
+177 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/android-arm'
+177 silly reify ]
+178 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/aix-ppc64
+179 silly reify mark deleted [
+179 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/aix-ppc64'
+179 silly reify ]
+180 silly audit bulk request failed undefined
+181 http cache why-is-node-running@https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-2.3.0.tgz 1ms (cache hit)
+182 http cache nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz 0ms (cache hit)
+183 http cache mime@https://registry.npmjs.org/mime/-/mime-2.6.0.tgz 0ms (cache hit)
+184 http cache @vitest/utils@https://registry.npmjs.org/@vitest/utils/-/utils-3.1.2.tgz 0ms (cache hit)
+185 http cache @vitest/spy@https://registry.npmjs.org/@vitest/spy/-/spy-3.1.2.tgz 0ms (cache hit)
+186 http cache @vitest/runner@https://registry.npmjs.org/@vitest/runner/-/runner-3.1.2.tgz 0ms (cache hit)
+187 http cache @vitest/snapshot@https://registry.npmjs.org/@vitest/snapshot/-/snapshot-3.1.2.tgz 0ms (cache hit)
+188 http cache @vitest/mocker@https://registry.npmjs.org/@vitest/mocker/-/mocker-3.1.2.tgz 0ms (cache hit)
+189 http cache @vitest/pretty-format@https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-3.1.2.tgz 1ms (cache hit)
+190 http cache @vitest/expect@https://registry.npmjs.org/@vitest/expect/-/expect-3.1.2.tgz 0ms (cache hit)
+191 http cache @rollup/rollup-darwin-arm64@https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.40.1.tgz 0ms (cache hit)
+192 http cache @paralleldrive/cuid2@https://registry.npmjs.org/@paralleldrive/cuid2/-/cuid2-2.2.2.tgz 2ms (cache hit)
+193 http cache @noble/hashes@https://registry.npmjs.org/@noble/hashes/-/hashes-1.8.0.tgz 0ms (cache hit)
+194 http cache @esbuild/darwin-arm64@https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.25.3.tgz 0ms (cache hit)
+195 http cache vitest@https://registry.npmjs.org/vitest/-/vitest-3.1.2.tgz 0ms (cache hit)
+196 http cache vite-node@https://registry.npmjs.org/vite-node/-/vite-node-3.1.2.tgz 0ms (cache hit)
+197 http cache vite@https://registry.npmjs.org/vite/-/vite-6.3.3.tgz 0ms (cache hit)
+198 http cache tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.13.tgz 0ms (cache hit)
+199 http cache std-env@https://registry.npmjs.org/std-env/-/std-env-3.9.0.tgz 0ms (cache hit)
+200 http cache split2@https://registry.npmjs.org/split2/-/split2-4.2.0.tgz 0ms (cache hit)
+201 http cache rollup@https://registry.npmjs.org/rollup/-/rollup-4.40.1.tgz 0ms (cache hit)
+202 http cache postgres-bytea@https://registry.npmjs.org/postgres-bytea/-/postgres-bytea-1.0.0.tgz 0ms (cache hit)
+203 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.2.tgz 0ms (cache hit)
+204 http cache pg-protocol@https://registry.npmjs.org/pg-protocol/-/pg-protocol-1.8.0.tgz 0ms (cache hit)
+205 http cache pg-pool@https://registry.npmjs.org/pg-pool/-/pg-pool-3.8.0.tgz 0ms (cache hit)
+206 http cache pgpass@https://registry.npmjs.org/pgpass/-/pgpass-1.0.5.tgz 0ms (cache hit)
+207 http cache pg-connection-string@https://registry.npmjs.org/pg-connection-string/-/pg-connection-string-2.7.0.tgz 0ms (cache hit)
+208 http cache pg-cloudflare@https://registry.npmjs.org/pg-cloudflare/-/pg-cloudflare-1.1.1.tgz 0ms (cache hit)
+209 http cache pg@https://registry.npmjs.org/pg/-/pg-8.14.1.tgz 0ms (cache hit)
+210 http cache formidable@https://registry.npmjs.org/formidable/-/formidable-3.5.4.tgz 0ms (cache hit)
+211 http cache fdir@https://registry.npmjs.org/fdir/-/fdir-6.4.4.tgz 0ms (cache hit)
+212 http cache esbuild@https://registry.npmjs.org/esbuild/-/esbuild-0.25.3.tgz 0ms (cache hit)
+213 http cache es-module-lexer@https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-1.7.0.tgz 0ms (cache hit)
+214 http cache cookie@https://registry.npmjs.org/cookie/-/cookie-0.7.2.tgz 0ms (cache hit)
+215 verbose audit error FetchError: request to https://registry.npmjs.org/-/npm/v1/security/audits/quick failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+215 verbose audit error     at ClientRequest.<anonymous> (/usr/local/lib/node_modules/npm/node_modules/minipass-fetch/lib/index.js:130:14)
+215 verbose audit error     at ClientRequest.emit (node:events:524:28)
+215 verbose audit error     at emitErrorEvent (node:_http_client:104:11)
+215 verbose audit error     at _destroy (node:_http_client:898:9)
+215 verbose audit error     at onSocketNT (node:_http_client:918:5)
+215 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+215 verbose audit error   code: 'ENOTFOUND',
+215 verbose audit error   errno: 'ENOTFOUND',
+215 verbose audit error   syscall: 'getaddrinfo',
+215 verbose audit error   hostname: 'registry.npmjs.org',
+215 verbose audit error   type: 'system'
+215 verbose audit error }
+216 silly audit error undefined
+217 silly audit report null
+218 silly tarball no local data for why-is-node-running@https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-2.3.0.tgz. Extracting by manifest.
+219 silly tarball no local data for nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz. Extracting by manifest.
+220 silly tarball no local data for mime@https://registry.npmjs.org/mime/-/mime-2.6.0.tgz. Extracting by manifest.
+221 silly tarball no local data for @vitest/utils@https://registry.npmjs.org/@vitest/utils/-/utils-3.1.2.tgz. Extracting by manifest.
+222 silly tarball no local data for @vitest/spy@https://registry.npmjs.org/@vitest/spy/-/spy-3.1.2.tgz. Extracting by manifest.
+223 silly tarball no local data for @vitest/runner@https://registry.npmjs.org/@vitest/runner/-/runner-3.1.2.tgz. Extracting by manifest.
+224 silly tarball no local data for @vitest/snapshot@https://registry.npmjs.org/@vitest/snapshot/-/snapshot-3.1.2.tgz. Extracting by manifest.
+225 silly tarball no local data for @vitest/mocker@https://registry.npmjs.org/@vitest/mocker/-/mocker-3.1.2.tgz. Extracting by manifest.
+226 silly tarball no local data for @vitest/pretty-format@https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-3.1.2.tgz. Extracting by manifest.
+227 silly tarball no local data for @vitest/expect@https://registry.npmjs.org/@vitest/expect/-/expect-3.1.2.tgz. Extracting by manifest.
+228 silly tarball no local data for @rollup/rollup-darwin-arm64@https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.40.1.tgz. Extracting by manifest.
+229 silly tarball no local data for @paralleldrive/cuid2@https://registry.npmjs.org/@paralleldrive/cuid2/-/cuid2-2.2.2.tgz. Extracting by manifest.
+230 silly tarball no local data for @noble/hashes@https://registry.npmjs.org/@noble/hashes/-/hashes-1.8.0.tgz. Extracting by manifest.
+231 silly tarball no local data for vitest@https://registry.npmjs.org/vitest/-/vitest-3.1.2.tgz. Extracting by manifest.
+232 silly tarball no local data for @esbuild/darwin-arm64@https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.25.3.tgz. Extracting by manifest.
+233 silly tarball no local data for vite-node@https://registry.npmjs.org/vite-node/-/vite-node-3.1.2.tgz. Extracting by manifest.
+234 silly tarball no local data for vite@https://registry.npmjs.org/vite/-/vite-6.3.3.tgz. Extracting by manifest.
+235 silly tarball no local data for tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.13.tgz. Extracting by manifest.
+236 silly tarball no local data for std-env@https://registry.npmjs.org/std-env/-/std-env-3.9.0.tgz. Extracting by manifest.
+237 silly tarball no local data for split2@https://registry.npmjs.org/split2/-/split2-4.2.0.tgz. Extracting by manifest.
+238 silly tarball no local data for rollup@https://registry.npmjs.org/rollup/-/rollup-4.40.1.tgz. Extracting by manifest.
+239 silly tarball no local data for postgres-bytea@https://registry.npmjs.org/postgres-bytea/-/postgres-bytea-1.0.0.tgz. Extracting by manifest.
+240 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.2.tgz. Extracting by manifest.
+241 silly tarball no local data for pg-protocol@https://registry.npmjs.org/pg-protocol/-/pg-protocol-1.8.0.tgz. Extracting by manifest.
+242 silly tarball no local data for pg-pool@https://registry.npmjs.org/pg-pool/-/pg-pool-3.8.0.tgz. Extracting by manifest.
+243 silly tarball no local data for pgpass@https://registry.npmjs.org/pgpass/-/pgpass-1.0.5.tgz. Extracting by manifest.
+244 silly tarball no local data for pg-connection-string@https://registry.npmjs.org/pg-connection-string/-/pg-connection-string-2.7.0.tgz. Extracting by manifest.
+245 silly tarball no local data for pg-cloudflare@https://registry.npmjs.org/pg-cloudflare/-/pg-cloudflare-1.1.1.tgz. Extracting by manifest.
+246 silly tarball no local data for pg@https://registry.npmjs.org/pg/-/pg-8.14.1.tgz. Extracting by manifest.
+247 silly tarball no local data for formidable@https://registry.npmjs.org/formidable/-/formidable-3.5.4.tgz. Extracting by manifest.
+248 silly tarball no local data for fdir@https://registry.npmjs.org/fdir/-/fdir-6.4.4.tgz. Extracting by manifest.
+249 silly tarball no local data for esbuild@https://registry.npmjs.org/esbuild/-/esbuild-0.25.3.tgz. Extracting by manifest.
+250 silly tarball no local data for es-module-lexer@https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-1.7.0.tgz. Extracting by manifest.
+251 silly tarball no local data for cookie@https://registry.npmjs.org/cookie/-/cookie-0.7.2.tgz. Extracting by manifest.
+252 http fetch GET https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-2.3.0.tgz attempt 1 failed with ENOTFOUND
+253 http fetch GET https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz attempt 1 failed with ENOTFOUND
+254 http fetch GET https://registry.npmjs.org/mime/-/mime-2.6.0.tgz attempt 1 failed with ENOTFOUND
+255 http fetch GET https://registry.npmjs.org/@vitest/utils/-/utils-3.1.2.tgz attempt 1 failed with ENOTFOUND
+256 http fetch GET https://registry.npmjs.org/@vitest/spy/-/spy-3.1.2.tgz attempt 1 failed with ENOTFOUND
+257 http fetch GET https://registry.npmjs.org/@vitest/runner/-/runner-3.1.2.tgz attempt 1 failed with ENOTFOUND
+258 http fetch GET https://registry.npmjs.org/@vitest/snapshot/-/snapshot-3.1.2.tgz attempt 1 failed with ENOTFOUND
+259 http fetch GET https://registry.npmjs.org/@vitest/mocker/-/mocker-3.1.2.tgz attempt 1 failed with ENOTFOUND
+260 http fetch GET https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-3.1.2.tgz attempt 1 failed with ENOTFOUND
+261 http fetch GET https://registry.npmjs.org/@vitest/expect/-/expect-3.1.2.tgz attempt 1 failed with ENOTFOUND
+262 http fetch GET https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.40.1.tgz attempt 1 failed with ENOTFOUND
+263 http fetch GET https://registry.npmjs.org/@paralleldrive/cuid2/-/cuid2-2.2.2.tgz attempt 1 failed with ENOTFOUND
+264 http fetch GET https://registry.npmjs.org/@noble/hashes/-/hashes-1.8.0.tgz attempt 1 failed with ENOTFOUND
+265 http fetch GET https://registry.npmjs.org/vitest/-/vitest-3.1.2.tgz attempt 1 failed with ENOTFOUND
+266 http fetch GET https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.25.3.tgz attempt 1 failed with ENOTFOUND
+267 http fetch GET https://registry.npmjs.org/npm attempt 2 failed with ENOTFOUND
+268 http fetch GET https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-2.3.0.tgz attempt 2 failed with ENOTFOUND
+269 http fetch GET https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz attempt 2 failed with ENOTFOUND
+270 http fetch GET https://registry.npmjs.org/mime/-/mime-2.6.0.tgz attempt 2 failed with ENOTFOUND
+271 http fetch GET https://registry.npmjs.org/@vitest/utils/-/utils-3.1.2.tgz attempt 2 failed with ENOTFOUND
+272 http fetch GET https://registry.npmjs.org/@vitest/spy/-/spy-3.1.2.tgz attempt 2 failed with ENOTFOUND
+273 http fetch GET https://registry.npmjs.org/@vitest/runner/-/runner-3.1.2.tgz attempt 2 failed with ENOTFOUND
+274 http fetch GET https://registry.npmjs.org/@vitest/snapshot/-/snapshot-3.1.2.tgz attempt 2 failed with ENOTFOUND
+275 http fetch GET https://registry.npmjs.org/@vitest/mocker/-/mocker-3.1.2.tgz attempt 2 failed with ENOTFOUND
+276 http fetch GET https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-3.1.2.tgz attempt 2 failed with ENOTFOUND
+277 http fetch GET https://registry.npmjs.org/@vitest/expect/-/expect-3.1.2.tgz attempt 2 failed with ENOTFOUND
+278 http fetch GET https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.40.1.tgz attempt 2 failed with ENOTFOUND
+279 http fetch GET https://registry.npmjs.org/@paralleldrive/cuid2/-/cuid2-2.2.2.tgz attempt 2 failed with ENOTFOUND
+280 http fetch GET https://registry.npmjs.org/@noble/hashes/-/hashes-1.8.0.tgz attempt 2 failed with ENOTFOUND
+281 http fetch GET https://registry.npmjs.org/vitest/-/vitest-3.1.2.tgz attempt 2 failed with ENOTFOUND
+282 http fetch GET https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.25.3.tgz attempt 2 failed with ENOTFOUND
+283 http fetch GET https://registry.npmjs.org/npm attempt 3 failed with ENOTFOUND
+284 http fetch GET https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-2.3.0.tgz attempt 3 failed with ENOTFOUND
+285 http fetch GET https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz attempt 3 failed with ENOTFOUND
+286 http fetch GET https://registry.npmjs.org/mime/-/mime-2.6.0.tgz attempt 3 failed with ENOTFOUND
+287 http fetch GET https://registry.npmjs.org/@vitest/utils/-/utils-3.1.2.tgz attempt 3 failed with ENOTFOUND
+288 http fetch GET https://registry.npmjs.org/@vitest/spy/-/spy-3.1.2.tgz attempt 3 failed with ENOTFOUND
+289 http fetch GET https://registry.npmjs.org/@vitest/runner/-/runner-3.1.2.tgz attempt 3 failed with ENOTFOUND
+290 http fetch GET https://registry.npmjs.org/@vitest/snapshot/-/snapshot-3.1.2.tgz attempt 3 failed with ENOTFOUND
+291 http fetch GET https://registry.npmjs.org/@vitest/mocker/-/mocker-3.1.2.tgz attempt 3 failed with ENOTFOUND
+292 http fetch GET https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-3.1.2.tgz attempt 3 failed with ENOTFOUND
+293 http fetch GET https://registry.npmjs.org/@vitest/expect/-/expect-3.1.2.tgz attempt 3 failed with ENOTFOUND
+294 http fetch GET https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.40.1.tgz attempt 3 failed with ENOTFOUND
+295 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-darwin-arm64
+296 silly reify mark deleted [
+296 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@rollup/rollup-darwin-arm64'
+296 silly reify ]
+297 http fetch GET https://registry.npmjs.org/@paralleldrive/cuid2/-/cuid2-2.2.2.tgz attempt 3 failed with ENOTFOUND
+298 http fetch GET https://registry.npmjs.org/@noble/hashes/-/hashes-1.8.0.tgz attempt 3 failed with ENOTFOUND
+299 http fetch GET https://registry.npmjs.org/vitest/-/vitest-3.1.2.tgz attempt 3 failed with ENOTFOUND
+300 http fetch GET https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.25.3.tgz attempt 3 failed with ENOTFOUND
+301 verbose reify failed optional dependency /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/darwin-arm64
+302 silly reify mark deleted [
+302 silly reify   '/Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/node_modules/@esbuild/darwin-arm64'
+302 silly reify ]
+303 verbose cwd /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F
+304 verbose os Darwin 23.5.0
+305 verbose node v22.13.0
+306 verbose npm  v10.9.2
+307 error Exit handler never called!
+308 error This is an error with npm itself. Please report this error at:
+309 error   <https://github.com/npm/cli/issues>
+310 verbose exit 1
+311 verbose code 1
+312 error A complete log of this run can be found in: /Users/ifeoladokun/Library/Mobile Documents/com~apple~CloudDocs/B39F/B39F/.npm-cache/_logs/2026-03-06T01_28_49_561Z-debug-0.log
